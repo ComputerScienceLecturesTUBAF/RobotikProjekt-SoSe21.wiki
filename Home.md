@@ -39,7 +39,8 @@ Der UGV stellt sobald er gestartet wurde, das 2.4GHz WiFi Netz `RobotikProjektAl
 Das System besteht aus zwei mehr oder weniger unabhängigen Kreisen, dem UGV und der Sensorverarbeitung, beide Teile werden von einzelnen Akkumulatoren mit Strom versorgt, welche man vor jeder Fahrt überprüfen sollte.  
 Eine kurze Anleitung zum Laden beider Akkus folgt in Kürze.
 
-
+## Anmerkungen
+Da es für den Xavier NX keine Pakete für die genutzen ROS Versionen gibt, müssen zusätzlich benötigte Pakete in einem eigenen Workspace hinzugefügt werden, damit diese funktionieren.
 
 ## Weiterführende Links
 * http://wiki.ros.org/Robots/Husky
