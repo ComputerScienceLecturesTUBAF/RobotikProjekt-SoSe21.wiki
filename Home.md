@@ -29,7 +29,7 @@
 3. Betätigen des Batterietrennschalter um Laserscanner und Xavier NX zu starten
 4. Starten der benötigten Software auf dem Xavier NX
 
-## Zugriff 
+## Zugriff
 Der UGV stellt sobald er gestartet wurde, das 2.4GHz WiFi Netz `RobotikProjektAlex` bereit, über welches ihr Zugriff auf alle benötigten Geräte bekommt. Die Rechneneinheiten sind über ssh auf Port 22 erreichbar. Der Benutzername ist jeweils `alex`, das Passwort ist überall das gleiche und wird euch vom Projektverantwortlichem mitgeteilt. Im Normalfall sollte Zugriff auf den x86 Rechner nicht nötig sein, außer an den Treibern des UGV sollen Dinge verändert werden.
 * Xavier NX 192.168.X.X
 * x86 192.168.X.X
@@ -47,5 +47,13 @@ Da es für den Xavier NX keine Pakete für die genutzen ROS Versionen gibt, müs
 * https://www.stereolabs.com/docs/integrations/
 
 
-## Backup 
+## Backup
 Für den Fall der Fälle, steht ein Backup des Systems in grundlegender Konfiguration zur Verfügung, welches wieder aufgespielt werden kann. Dies benötigt aber einiges an Zeit und sollte nicht zur Gewohnheit werden.
+
+## Befahrbare Wege
+
+[[preview]](./imgs/BefahrbareWege1.png)
+
+In Absprache mit der TU Bergakademie Freiberg und der Stadt Freiberg, kann der Roboter auf den Gehwegen der Straße/Wege betrieben werden, die in der Karte mit grün markiert sind.
+An Straßen, die mit rot markiert sind, darf der Roboter lediglich transportiert werden.
+Auf allen weiteren Wegen/Straßen sollte der Roboter weder transportiert noch betrieben werden!
