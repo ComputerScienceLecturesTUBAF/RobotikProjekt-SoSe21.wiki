@@ -52,7 +52,7 @@ Für den Fall der Fälle, steht ein Backup des Systems in grundlegender Konfigur
 
 ## Befahrbare Wege
 
-[[preview]](./imgs/BefahrbareWege1.png)
+![preview](./imgs/BefahrbareWege1.png)
 
 In Absprache mit der TU Bergakademie Freiberg und der Stadt Freiberg, kann der Roboter auf den Gehwegen der Straße/Wege betrieben werden, die in der Karte mit grün markiert sind.
 An Straßen, die mit rot markiert sind, darf der Roboter lediglich transportiert werden.
